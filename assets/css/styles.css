@@ -583,6 +583,175 @@ code {
   text-align: right;
 }
 .video-caption a::after { content: " \2197"; }
+.video-caption__label {
+  float: left;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+.video-caption:has(.video-caption__label)::after { content: ""; display: block; clear: both; }
+
+
+/* ---------- Milestone details (inside a version panel, e.g. 0.5.0) ---------- */
+
+.milestone { margin-top: clamp(40px, 6vw, 64px); }
+
+.milestone__title {
+  margin: 0;
+  font-size: clamp(24px, 3vw, 30px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.milestone__lead {
+  margin: 14px 0 0;
+  max-width: 700px;
+  font-size: clamp(17px, 1.9vw, 19px);
+  color: var(--text-muted);
+}
+
+.contrib-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: clamp(24px, 4vw, 36px);
+}
+
+.contrib {
+  padding: clamp(22px, 3vw, 32px);
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--text) 4%, var(--surface));
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.contrib__label {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+}
+
+.contrib__title {
+  margin: 0 0 12px;
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.contrib p,
+.contrib li { font-size: 15px; color: var(--text-muted); }
+.contrib p { margin: 0 0 0.9em; }
+.contrib p:last-child { margin-bottom: 0; }
+.contrib ul { margin: 0 0 0.9em; padding-left: 1.2em; display: grid; gap: 4px; }
+.contrib ul:last-child { margin-bottom: 0; }
+
+/* wide card with a figure on the side (performance) */
+.contrib--wide {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 24px clamp(24px, 5vw, 56px);
+}
+.contrib__stat { margin: 0; display: grid; gap: 4px; max-width: 220px; }
+.contrib .contrib__stat-value {
+  font-size: clamp(44px, 6vw, 60px);
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--text);
+}
+.contrib__stat-note { font-size: 13px; line-height: 1.4; }
+
+/* small three-step flow (library → Claude → Bielik) */
+.flow {
+  list-style: none;
+  margin: 0 0 0.9em;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+  counter-reset: flow;
+}
+.flow li {
+  counter-increment: flow;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--line);
+  font-size: 14px;
+  color: var(--text);
+}
+.flow li::before {
+  content: counter(flow);
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* skills as pills */
+.skill-tags {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.skill-tags li {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line));
+  background: color-mix(in srgb, var(--accent) 7%, var(--surface));
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* my role */
+.role { margin-top: 20px; }
+.role__title {
+  margin: 0 0 10px;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.version-block .role__list { list-style: none; padding-left: 0; }
+.role__list li { position: relative; padding-left: 26px; }
+.role__list li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.45em;
+  width: 10px;
+  height: 5px;
+  border-left: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+}
+.role__note {
+  padding: clamp(22px, 3vw, 28px);
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--text) 4%, var(--surface));
+  box-shadow: inset 0 0 0 1px var(--line);
+  align-self: start;
+}
+
+@media (max-width: 760px) {
+  .contrib-grid { grid-template-columns: 1fr; }
+  .contrib--wide { grid-template-columns: 1fr; }
+  .contrib__stat { max-width: none; }
+}
 
 
 /* ---------- Story (inside About my process) ---------- */

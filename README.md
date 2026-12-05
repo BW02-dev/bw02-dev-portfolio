@@ -99,16 +99,21 @@ Inside the panel, change:
 If you want to mark text as unfinished, give it `class="placeholder-text"`. It then gets a
 dashed outline so you can spot it. Remove the class once the real text is in.
 
-### Add a new version (e.g. 0.2.0)
+The page currently has **0.1.0** and **0.5.0**, listed oldest first. The 0.5.0
+panel also contains *What I learned & my contributions* (cards), *Skills I
+developed* (pills) and *My role in the project*. They use the `.milestone`,
+`.contrib`, `.skill-tags` and `.role` styles in `styles.css`.
 
-1. In `.versions__list`, copy the `<li>…</li>` with the 0.1.0 button and put the
-   copy **first** (newest first). Change the number and set
-   `aria-controls="version-0-2-0"`.
+### Add a new version (e.g. 0.6.0)
+
+1. In `.versions__list`, copy a `<li>…</li>` version button and put the copy
+   **after the last one** (oldest first). Change the number and set
+   `aria-controls="version-0-6-0"`.
 2. Copy the whole `<article class="version-panel" id="version-0-1-0" …>…</article>`
-   block, and paste it above the 0.1.0 panel.
-3. In the copy, change `id="version-0-1-0"` → `id="version-0-2-0"`, the
-   `aria-labelledby` / heading `id`s (they must be unique, e.g. `version-0-2-0-title`,
-   `v020-new`, `v020-learned`), the version text, and the YouTube link.
+   block, and paste it below the last panel.
+3. In the copy, change `id="version-0-1-0"` → `id="version-0-6-0"`, the
+   `aria-labelledby` / heading `id`s (they must be unique, e.g. `version-0-6-0-title`,
+   `v060-new`, `v060-learned`), the version text, and the YouTube link.
 
 No JavaScript changes are needed.
 
