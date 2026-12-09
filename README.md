@@ -51,8 +51,7 @@ No JavaScript or CSS changes are needed.
 placeholder. When the YouTube video is ready, follow the boxed comment
 **YOUTUBE VIDEO FOR MAKE PLAN v1.3** in that file: delete the `PLACEHOLDER` block,
 un-comment the `PLAYER` block and put the video ID in both places. The rules in
-section 1 apply. The "Watch the demo" buttons point at the video section; if Make
-Plan gets a public Store link, swap it in (see the comment next to the nav button).
+section 1 apply. The "Watch the demo" link in the hero points at the video section.
 
 ---
 
@@ -162,7 +161,10 @@ All visible text is in the HTML files, split into commented sections
 - **Story**: the "How it started" block in `projects/modcut.html` and the
   **My journey** timeline in `index.html`. Keep the age and timeline up to date.
 - **ModCut Microsoft Store link**: appears three times in `projects/modcut.html`
-  (nav, hero, final CTA). Search for `apps.microsoft.com`.
+  (nav, hero, final CTA) and once on its card in `index.html`.
+  Search for `apps.microsoft.com`.
+- **Make Plan Microsoft Store link**: the same three places in
+  `projects/make-plan.html`, plus its card in `index.html`.
 - **GitHub link**: in the `FOOTER` of every page.
 
 Design tweaks such as the accent colour, fonts and spacing are the variables at the top of

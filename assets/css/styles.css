@@ -873,6 +873,13 @@ code {
   padding: clamp(24px, 3vw, 32px);
 }
 .project-card__body > .link-arrow { margin-top: auto; padding-top: 4px; }
+.project-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: auto 0 0;
+  padding-top: 4px;
+}
 
 .project-card__meta {
   display: flex;
