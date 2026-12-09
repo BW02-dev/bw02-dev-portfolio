@@ -1,0 +1,140 @@
+<!doctype html>
+<!--
+  NEW PROJECT TEMPLATE
+  1. Copy this file to projects/<project-name>.html (lowercase, hyphens: e.g. projects/my-app.html).
+  2. Replace every PROJECT_NAME / VERSION / text below, and delete the noindex line.
+  3. Keep only the sections that fit the project. Every section is optional, and you can
+     reuse any block from make-plan.html or modcut.html (version chips, contrib cards,
+     feature grid, stats, gallery, skill tags…). They all use assets/css/styles.css.
+  4. Put screenshots in assets/img/<project-name>/ (JPG, about 1600 px wide).
+  5. Add a project card on index.html (see the "PROJECTS" comment there) and,
+     if you like, a step in the "My journey" timeline.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex"><!-- delete this line in the real project page -->
+  <title>PROJECT_NAME — short description · BW02 Dev Portfolio</title>
+  <meta name="description" content="One-sentence description of PROJECT_NAME. A project by bw02-dev.">
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="../index.html" aria-label="BW02 Dev Portfolio, home">BW02 Dev Portfolio</a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="../index.html#projects">All projects</a>
+        <a href="#features">Features</a>
+        <a href="#learned">What I learned</a>
+        <a href="#role">My role</a>
+      </nav>
+      <a class="btn btn--small" href="#video">Watch the demo</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- OVERVIEW: name, version, tagline, short description, quick facts -->
+    <section class="hero" id="top">
+      <nav class="breadcrumb reveal" aria-label="Breadcrumb">
+        <a href="../index.html#projects">Projects</a>
+        <span aria-current="page">PROJECT_NAME</span>
+      </nav>
+      <p class="eyebrow reveal">A project by bw02-dev · Version VERSION</p>
+      <h1 class="hero__title reveal">PROJECT_NAME</h1>
+      <p class="hero__tagline reveal">A short tagline.</p>
+      <p class="hero__lead reveal">One or two sentences about what the project is.</p>
+      <ul class="facts reveal" aria-label="Project facts">
+        <li><span class="facts__value">VERSION</span><span class="facts__label">Current version</span></li>
+        <li><span class="facts__value">Platform</span><span class="facts__label">Where it runs</span></li>
+        <li><span class="facts__value">Tech</span><span class="facts__label">Main technologies</span></li>
+      </ul>
+    </section>
+
+    <!-- VIDEO + SCREENSHOTS (video: see the YOUTUBE comment in make-plan.html) -->
+    <section class="section section--tight" id="video" aria-labelledby="video-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">See it in action</p>
+          <h2 class="section-title" id="video-title">PROJECT_NAME VERSION.</h2>
+        </header>
+        <div class="video-frame video-placeholder reveal">
+          <div class="video-placeholder__inner">
+            <p class="video-placeholder__title">Video presentation of PROJECT_NAME VERSION</p>
+            <p class="video-placeholder__note">Coming soon</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section section--alt" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Features</p>
+          <h2 class="section-title" id="features-title">What it does.</h2>
+        </header>
+        <ul class="feature-grid">
+          <li class="feature reveal"><h3>Feature</h3><p>One sentence about it.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WHAT I LEARNED -->
+    <section class="section" id="learned" aria-labelledby="learned-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">What I learned</p>
+          <h2 class="section-title" id="learned-title">Skills I built on PROJECT_NAME.</h2>
+        </header>
+        <div class="learn-grid">
+          <article class="learn reveal"><h3>Skill</h3><p>What I actually did to learn it.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MY ROLE -->
+    <section class="section section--alt" id="role" aria-labelledby="role-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">My role</p>
+          <h2 class="section-title" id="role-title">What I did, and how AI helped.</h2>
+        </header>
+        <div class="version-panel__grid role reveal">
+          <div class="version-block">
+            <h3 class="role__title">What I was responsible for</h3>
+            <ul class="role__list"><li>Responsibility</li></ul>
+          </div>
+          <div class="version-block role__note">
+            <h3 class="role__title">How AI tools fit in</h3>
+            <p>Which tools helped, and with what.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__by">
+        Designed and directed by <strong>bw02-dev</strong>
+        · <a href="../index.html">BW02 Dev Portfolio</a>
+        · <a href="https://github.com/BW02-dev" target="_blank" rel="noopener">GitHub</a>
+      </p>
+      <p class="footer__copy">© <span id="year">2026</span> bw02-dev</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Sends this site's origin to embeds such as YouTube (required, or YouTube shows "Error 153") -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>ModCut — a video editor · BW02 Dev Portfolio</title>
+  <meta name="description" content="ModCut is a video-editing app for Windows with features inspired by tools such as CapCut and After Effects. A portfolio project by bw02-dev.">
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+
+  <!-- Social preview (shown when the link is shared) -->
+  <meta property="og:title" content="ModCut — a video editor by bw02-dev">
+  <meta property="og:description" content="Bold edits. Without the busywork.">
+  <meta property="og:type" content="website">
+
+  <!-- Enables animations and the version toggle only when JavaScript runs (content stays visible without JS) -->
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================ NAVIGATION ============================ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="../index.html" aria-label="BW02 Dev Portfolio, home">BW02 Dev Portfolio</a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="../index.html#projects">All projects</a>
+        <a href="#versions">Versions</a>
+        <a href="#process">About my process</a>
+      </nav>
+      <a class="btn btn--small" href="https://apps.microsoft.com/detail/9N9L1PCPVXDK?hl=en-us&amp;gl=PL&amp;ocid=pdpshare" target="_blank" rel="noopener">Get the app</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- =============================== HERO =============================== -->
+    <section class="hero" id="top">
+      <nav class="breadcrumb reveal" aria-label="Breadcrumb">
+        <a href="../index.html#projects">Projects</a>
+        <span aria-current="page">ModCut</span>
+      </nav>
+      <p class="eyebrow reveal">A project by bw02-dev</p>
+      <h1 class="hero__title reveal">ModCut</h1>
+      <p class="hero__tagline reveal">Bold edits. Without the busywork.</p>
+      <p class="hero__lead reveal">
+        A video-editing app for Windows, with features inspired by tools
+        such as CapCut and After Effects.
+      </p>
+      <div class="hero__actions reveal">
+        <a class="btn" href="https://apps.microsoft.com/detail/9N9L1PCPVXDK?hl=en-us&amp;gl=PL&amp;ocid=pdpshare" target="_blank" rel="noopener">
+          Get it from the Microsoft Store
+        </a>
+        <a class="link-arrow" href="#versions">Explore versions</a>
+      </div>
+    </section>
+
+    <!-- ============================= VERSIONS ============================= -->
+    <!--
+      HOW THIS WORKS
+      - Each version has ONE button in .versions__list and ONE <article class="version-panel">.
+      - The button's aria-controls must equal the panel's id.
+      - To add a version: copy a <li> button and a whole <article> panel, then change
+        the version number, the id / aria-controls pair, the text and the video link.
+      - Versions are listed in order, oldest first (0.1.0, then 0.5.0). See README.md → "Versions".
+      - 0.5.0 also has "What I learned & my contributions", "Skills I developed" and
+        "My role in the project" (.milestone sections, styles in styles.css).
+    -->
+    <section class="section versions" id="versions" aria-labelledby="versions-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Versions</p>
+          <h2 class="section-title" id="versions-title">How ModCut has grown.</h2>
+          <p class="section-lead">
+            Select a version to see what it added, what I learned along the way,
+            and a video of it in action.
+          </p>
+        </header>
+
+        <ul class="versions__list reveal" aria-label="ModCut versions">
+          <li>
+            <button class="version-chip" type="button" aria-expanded="false" aria-controls="version-0-1-0">
+              <span class="version-chip__label">Version</span>
+              <span class="version-chip__number">0.1.0</span>
+            </button>
+          </li>
+          <li>
+            <button class="version-chip" type="button" aria-expanded="false" aria-controls="version-0-5-0">
+              <span class="version-chip__label">Version</span>
+              <span class="version-chip__number">0.5.0</span>
+            </button>
+          </li>
+        </ul>
+
+        <!-- ------------------------- VERSION 0.1.0 ------------------------- -->
+        <article class="version-panel" id="version-0-1-0" aria-labelledby="version-0-1-0-title">
+          <header class="version-panel__head">
+            <p class="eyebrow">Version 0.1.0</p>
+            <h3 class="version-panel__title" id="version-0-1-0-title">ModCut 0.1.0</h3>
+          </header>
+
+          <!--
+            ╔══════════════════════════════════════════════════════════════════╗
+            ║  YOUTUBE VIDEO FOR 0.1.0                                         ║
+            ║                                                                  ║
+            ║  To change the video, replace the video ID (Z1vDA2LC-rA) in the  ║
+            ║  iframe src AND in the "Watch on YouTube" link below it.         ║
+            ║  The src must be an embed URL:                                   ║
+            ║    https://www.youtube.com/embed/VIDEO_ID                        ║
+            ║  Keep referrerpolicy as it is (never "no-referrer"): YouTube     ║
+            ║  needs the referrer, otherwise it shows "Error 153".             ║
+            ║  No autoplay: don't add ?autoplay=1 or "autoplay" to allow.      ║
+            ╚══════════════════════════════════════════════════════════════════╝
+          -->
+          <!-- OPTION B — CLICKABLE THUMBNAIL (opens YouTube; can never show Error 153)
+               To switch: delete the OPTION A block below (from "OPTION A START" to
+               "OPTION A END"), then delete these 4 instruction lines and the
+               "END OF OPTION B" line, so the <a> block is no longer commented out.
+          <a class="video-frame video-thumb" href="https://youtu.be/Z1vDA2LC-rA" target="_blank" rel="noopener">
+            <img src="https://i.ytimg.com/vi/Z1vDA2LC-rA/hqdefault.jpg" alt="ModCut 0.1.0 demo video thumbnail" loading="lazy">
+            <span class="video-thumb__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+            </span>
+            <span class="video-thumb__label">Watch the 0.1.0 demo on YouTube</span>
+          </a>
+          END OF OPTION B -->
+
+
+          <!-- OPTION A START — embedded YouTube player -->
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube.com/embed/Z1vDA2LC-rA"
+              title="ModCut 0.1.0 demo"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+          <p class="video-caption">
+            <a href="https://youtu.be/Z1vDA2LC-rA" target="_blank" rel="noopener">Watch on YouTube</a>
+          </p>
+          <!-- OPTION A END -->
+
+          <div class="version-panel__grid">
+            <section class="version-block" aria-labelledby="v010-new">
+              <h4 class="version-block__title" id="v010-new">What's included in 0.1.0</h4>
+              <ul>
+                <li>An editor with a timeline, preview and properties panel</li>
+                <li>Sound effects</li>
+                <li>Captions from speech</li>
+                <li>Format templates</li>
+                <li>Transitions based on examples from finished edits</li>
+                <li>Speed controls</li>
+                <li>Effects, filters and colour adjustment</li>
+                <li>“Your Effect”, a custom animation editor</li>
+                <li>AI Assistant</li>
+                <li>AI Agent, using a downloadable AI model</li>
+              </ul>
+            </section>
+
+            <section class="version-block" aria-labelledby="v010-learned">
+              <h4 class="version-block__title" id="v010-learned">What I learned</h4>
+              <p>
+                How to manage a growing project so that adding new features
+                doesn't break the parts that already work.
+              </p>
+              <p>
+                As ModCut got bigger, I learned to keep things organised, check
+                how each new feature fits with what's already there, and test
+                changes so the app keeps working.
+              </p>
+            </section>
+          </div>
+        </article>
+
+        <!-- ------------------------- VERSION 0.5.0 ------------------------- -->
+        <article class="version-panel" id="version-0-5-0" aria-labelledby="version-0-5-0-title">
+          <header class="version-panel__head">
+            <p class="eyebrow">Version 0.5.0</p>
+            <h3 class="version-panel__title" id="version-0-5-0-title">ModCut 0.5.0</h3>
+          </header>
+
+          <!--
+            ╔══════════════════════════════════════════════════════════════════╗
+            ║  YOUTUBE VIDEO FOR 0.5.0                                         ║
+            ║                                                                  ║
+            ║  To change the video, replace the video ID (HGuvaN9YYas) in the  ║
+            ║  iframe src AND in the "Watch on YouTube" link below it.         ║
+            ║  Same rules as 0.1.0: embed URL, keep referrerpolicy, no         ║
+            ║  autoplay. See README.md → section 1.                            ║
+            ╚══════════════════════════════════════════════════════════════════╝
+          -->
+          <!-- OPTION B — CLICKABLE THUMBNAIL (opens YouTube; can never show Error 153)
+               To switch: delete the OPTION A block below (from "OPTION A START" to
+               "OPTION A END"), then delete these 4 instruction lines and the
+               "END OF OPTION B" line, so the <a> block is no longer commented out.
+          <a class="video-frame video-thumb" href="https://youtu.be/HGuvaN9YYas" target="_blank" rel="noopener">
+            <img src="https://i.ytimg.com/vi/HGuvaN9YYas/hqdefault.jpg" alt="ModCut v0.5.0 demo video thumbnail" loading="lazy">
+            <span class="video-thumb__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+            </span>
+            <span class="video-thumb__label">Watch the v0.5.0 demo on YouTube</span>
+          </a>
+          END OF OPTION B -->
+
+
+          <!-- OPTION A START — embedded YouTube player -->
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube.com/embed/HGuvaN9YYas"
+              title="ModCut v0.5.0 demo"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+          <p class="video-caption">
+            <span class="video-caption__label">ModCut v0.5.0 demo</span>
+            <a href="https://youtu.be/HGuvaN9YYas" target="_blank" rel="noopener">Watch on YouTube</a>
+          </p>
+          <!-- OPTION A END -->
+
+          <!-- WHAT I LEARNED & MY CONTRIBUTIONS -->
+          <section class="milestone" aria-labelledby="v050-learned">
+            <h4 class="milestone__title" id="v050-learned">What I learned &amp; my contributions</h4>
+            <p class="milestone__lead">
+              Version 0.5.0 was about more than new features. I built a knowledge
+              base and a context system to guide AI toward the visual style I wanted,
+              researched what ModCut was missing, used download data to decide which
+              languages to add, and made the app smaller and faster.
+            </p>
+
+            <div class="contrib-grid">
+              <article class="contrib">
+                <p class="contrib__label">01 · Knowledge</p>
+                <h5 class="contrib__title">AI knowledge base development</h5>
+                <p>
+                  I wanted AI to generate presentations and animations that matched
+                  my preferred visual style, so I started building a dedicated
+                  reference library for it. I collected:
+                </p>
+                <ul>
+                  <li>Animations and motion graphics</li>
+                  <li>Commercials and visual presentations</li>
+                  <li>Adobe After Effects and Premiere Pro tutorials</li>
+                  <li>Examples of professional editing and animation techniques</li>
+                </ul>
+                <p>
+                  I also wrote descriptions for the material: what happens at specific
+                  timestamps, which actions are performed, which tools are used and
+                  how each effect is created. The result is a structured collection of
+                  visual references and practical knowledge that AI can work from.
+                </p>
+              </article>
+
+              <article class="contrib">
+                <p class="contrib__label">02 · Context</p>
+                <h5 class="contrib__title">An AI knowledge and context system for animation generation</h5>
+                <p>
+                  I designed a system in which Claude acts as an intermediary between
+                  the knowledge library and the Bielik AI model.
+                </p>
+                <ol class="flow" aria-label="How the system works">
+                  <li>Reference library</li>
+                  <li>Claude selects instructions, knowledge and examples</li>
+                  <li>Bielik generates content</li>
+                </ol>
+                <p>
+                  Claude gives Bielik instructions, relevant knowledge, examples and
+                  access to the reference library, so it understands the kind of
+                  animations and presentations I expect and can use the collected
+                  material as inspiration. The work was about the context Bielik
+                  receives, not about training the model itself.
+                </p>
+              </article>
+
+              <article class="contrib">
+                <p class="contrib__label">03 · Research</p>
+                <h5 class="contrib__title">Product research and feature planning</h5>
+                <p>
+                  To find out what ModCut was missing, I used Google Gemini through its
+                  regular browser chat, the same way any user would, to see how the
+                  app was perceived and which editing workflows it could support.
+                </p>
+                <ul>
+                  <li>Asked about the product's capabilities</li>
+                  <li>Identified its limitations</li>
+                  <li>Gathered and critically evaluated suggestions</li>
+                  <li>Combined the useful ones with my own ideas</li>
+                  <li>Turned them into refined requirements for Claude to implement</li>
+                </ul>
+                <p>This research fed directly into ModCut 0.5.0.</p>
+              </article>
+
+              <article class="contrib">
+                <p class="contrib__label">04 · Data</p>
+                <h5 class="contrib__title">Data-driven localization</h5>
+                <p>
+                  I monitored statistics showing which countries ModCut was being
+                  downloaded in. That showed me where the app was missing languages,
+                  so I added them to make it more accessible.
+                </p>
+                <p>
+                  It taught me the value of basing product decisions on real user
+                  data rather than assumptions.
+                </p>
+              </article>
+
+              <article class="contrib contrib--wide">
+                <div>
+                  <p class="contrib__label">05 · Performance</p>
+                  <h5 class="contrib__title">Performance optimization</h5>
+                  <p>
+                    I worked on reducing the application's size and improving its
+                    performance and efficiency. Through this optimization work, ModCut
+                    improved by roughly half, according to my own project measurements.
+                  </p>
+                </div>
+                <p class="contrib__stat">
+                  <span class="contrib__stat-value">~50%</span>
+                  <span class="contrib__stat-note">improvement in size and performance, by my own project measurements</span>
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <!-- SKILLS DEVELOPED -->
+          <section class="milestone" aria-labelledby="v050-skills">
+            <h4 class="milestone__title" id="v050-skills">Skills I developed</h4>
+            <ul class="skill-tags">
+              <li>AI-assisted development workflows</li>
+              <li>AI knowledge-base design</li>
+              <li>Context engineering</li>
+              <li>Technical research</li>
+              <li>Product analysis</li>
+              <li>Requirements engineering</li>
+              <li>Feature planning</li>
+              <li>Data-driven decision-making</li>
+              <li>Application optimization</li>
+              <li>Localization strategy</li>
+              <li>Testing and iterative development</li>
+              <li>Critical evaluation of AI recommendations</li>
+            </ul>
+          </section>
+
+          <!-- MY ROLE -->
+          <section class="milestone" aria-labelledby="v050-role">
+            <h4 class="milestone__title" id="v050-role">My role in the project</h4>
+            <div class="version-panel__grid role">
+              <div class="version-block">
+                <h5 class="role__title">What I was responsible for</h5>
+                <ul class="role__list">
+                  <li>Defining the product direction and vision</li>
+                  <li>Identifying problems and opportunities</li>
+                  <li>Planning features and improvements</li>
+                  <li>Researching solutions</li>
+                  <li>Preparing knowledge resources for AI</li>
+                  <li>Evaluating AI-generated recommendations</li>
+                  <li>Making the final product decisions</li>
+                  <li>Testing the app and directing further improvements</li>
+                </ul>
+              </div>
+              <div class="version-block role__note">
+                <h5 class="role__title">How AI tools fit in</h5>
+                <p>
+                  AI tools helped with implementation and technical tasks. ModCut was
+                  not hand-coded by me line by line.
+                </p>
+                <p>
+                  What I brought was the product direction, the requirements, the
+                  research, the evaluation of every suggestion, and the decisions
+                  about what made it into the app.
+                </p>
+              </div>
+            </div>
+          </section>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================= ABOUT MY PROCESS ========================= -->
+    <section class="section section--alt" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">About my process</p>
+          <h2 class="section-title" id="process-title">My vision, built with AI tools.</h2>
+          <p class="section-lead">
+            I came up with the vision for ModCut and guided its development
+            with Claude Code and another AI coding agent. My role was to decide
+            what to build, explain it clearly, and keep testing until the result
+            matched what I had in mind.
+          </p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <h3 class="step__title">Shape the vision</h3>
+            <p>Decide what ModCut should be and how each feature should feel to use.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <h3 class="step__title">Write prompts</h3>
+            <p>Describe features to the AI tools, often with examples from finished edits.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <h3 class="step__title">Test the results</h3>
+            <p>Run what comes back, compare it with the goal, and find what's wrong.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">4</span>
+            <h3 class="step__title">Give feedback</h3>
+            <p>Explain what to change and repeat until it works the way I intended.</p>
+          </li>
+        </ol>
+
+        <div class="cases">
+          <article class="case reveal">
+            <h3 class="case__title">Transitions from real edits</h3>
+            <p>
+              I used examples from finished edits to show the AI the kind of
+              transitions I wanted, then guided it toward recreating similar
+              transitions in ModCut.
+            </p>
+          </article>
+
+          <article class="case reveal">
+            <h3 class="case__title">A pre-existing AI model, guided by me</h3>
+            <p>
+              ModCut includes a downloadable, pre-existing AI model. I didn't
+              train it from scratch. I guided how it's set up and how it behaves
+              through prompts, examples, testing and feedback.
+            </p>
+          </article>
+        </div>
+
+        <!-- STORY: keep the age and timeline up to date as time passes -->
+        <div class="story reveal">
+          <h3 class="story__title">How it started</h3>
+          <p>
+            About three years ago, when I was 13, I was learning Unity. My first
+            game followed a tutorial. Later I started using ChatGPT to help write
+            code for my own projects, and the code often had bugs or didn't do
+            what I expected.
+          </p>
+          <p>
+            So I learned through trial and error: how to explain my ideas clearly,
+            test AI-generated code, find the problems, and guide the AI toward
+            what I wanted. Sometimes I thought ideas through while walking my dog.
+            That's the same process I used to build ModCut.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ FINAL CTA ============================= -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta__inner reveal">
+        <h2 class="cta__title" id="cta-title">Try ModCut.</h2>
+        <p class="cta__lead">Available for Windows on the Microsoft Store.</p>
+        <a class="btn btn--large" href="https://apps.microsoft.com/detail/9N9L1PCPVXDK?hl=en-us&amp;gl=PL&amp;ocid=pdpshare" target="_blank" rel="noopener">
+          Get it from the Microsoft Store
+        </a>
+        <p class="cta__more"><a class="link-arrow" href="make-plan.html">Next project: Make Plan</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__by">
+        Designed and directed by <strong>bw02-dev</strong>
+        · <a href="../index.html">BW02 Dev Portfolio</a>
+        · <a href="https://github.com/BW02-dev" target="_blank" rel="noopener">GitHub</a>
+      </p>
+      <p class="footer__note">
+        ModCut is an independent project. It is not affiliated with or endorsed by
+        Apple, Microsoft, CapCut, or Adobe. Product names are mentioned only for reference.
+      </p>
+      <p class="footer__copy">© <span id="year">2026</span> bw02-dev</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

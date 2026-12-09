@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ModCut portfolio — behaviour
+   BW02 Dev Portfolio — behaviour (shared by every page)
    1. Versions: clicking a version button reveals its detail panel
    2. Stops a panel's YouTube video when the panel is closed
    3. Reveals sections on scroll

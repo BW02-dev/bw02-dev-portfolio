@@ -1,22 +1,28 @@
-# ModCut — portfolio site
+# BW02 Dev Portfolio
 
-A one-page portfolio site for **ModCut**, a video-editing app by **bw02-dev**.
-Plain HTML, CSS and JavaScript: no build step, no dependencies, ready for GitHub Pages.
+The developer portfolio of **bw02-dev**: a home page that lists all my projects,
+and one page per project. Plain HTML, CSS and JavaScript: no build step, no
+dependencies, ready for GitHub Pages.
 
 ```
 .
-├── index.html            ← all page text, the versions and their video links
+├── index.html               ← portfolio home: hero, Projects, My journey, How I work
+├── projects/
+│   ├── modcut.html          ← ModCut: versions, videos, milestones, process
+│   ├── make-plan.html       ← Make Plan v1.3 (video placeholder until the video is ready)
+│   └── _template.html       ← starting point for a new project page
 ├── assets/
-│   ├── css/styles.css    ← design (colours, fonts, spacing at the top)
-│   ├── js/main.js        ← version panels, stops video on close, subtle scroll animations
-│   └── favicon.svg       ← browser tab icon
-├── .gitignore            ← blocks video files (.mp4, .mov, …) from being committed
-├── .nojekyll             ← tells GitHub Pages to serve files as-is
+│   ├── css/styles.css       ← shared design (colours, fonts, spacing at the top)
+│   ├── js/main.js           ← version panels, stops video on close, scroll animations
+│   ├── img/<project>/       ← screenshots per project (JPG, ~1600 px wide)
+│   └── favicon.svg          ← browser tab icon
+├── .gitignore               ← blocks video files (.mp4, .mov, …) from being committed
+├── .nojekyll                ← tells GitHub Pages to serve files as-is
 └── README.md
 ```
 
-The page has four parts: **Hero** (tagline + Microsoft Store button), **Versions**,
-**About my process**, and a final **Microsoft Store** call to action.
+Old links to the former one-page ModCut site (for example `…/#version-0-5-0`)
+are redirected to `projects/modcut.html` by a small script in `index.html`.
 
 > **No video files in this repository.** GitHub rejects files over 100 MB, and
 > `.gitignore` blocks `.mp4`, `.mov`, `.webm` and other video files. Demo videos
@@ -24,9 +30,35 @@ The page has four parts: **Hero** (tagline + Microsoft Store button), **Versions
 
 ---
 
-## 1. Change a version's YouTube video
+## Add a new project
 
-Each version panel in `index.html` has a YouTube iframe, marked
+1. Copy `projects/_template.html` to `projects/<name>.html` (lowercase, hyphens),
+   replace the placeholder text and delete the `noindex` line. Keep only the
+   sections that fit the project; you can reuse any block from `make-plan.html`
+   or `modcut.html` (version chips, cards, feature grid, stats, gallery, tags).
+2. Put screenshots in `assets/img/<name>/`.
+3. In `index.html`, copy a whole `<article class="project-card">` block in the
+   **PROJECTS** section (newest first) and change the image, name, version,
+   description, technology tags and link.
+4. Optionally add a step to the **My journey** timeline, and "Next / Previous
+   project" links at the bottom of the neighbouring project pages.
+
+No JavaScript or CSS changes are needed.
+
+## Make Plan video
+
+`projects/make-plan.html` shows a "Video presentation of Make Plan v1.3 — Coming soon"
+placeholder. When the YouTube video is ready, follow the boxed comment
+**YOUTUBE VIDEO FOR MAKE PLAN v1.3** in that file: delete the `PLACEHOLDER` block,
+un-comment the `PLAYER` block and put the video ID in both places. The rules in
+section 1 apply. The "Watch the demo" buttons point at the video section; if Make
+Plan gets a public Store link, swap it in (see the comment next to the nav button).
+
+---
+
+## 1. Change a version's YouTube video (ModCut)
+
+Each version panel in `projects/modcut.html` has a YouTube iframe, marked
 **`YOUTUBE VIDEO FOR 0.1.0`**:
 
 ```html
@@ -67,7 +99,7 @@ Rules that keep the player working:
 
 ### Option B: clickable thumbnail instead of the player
 
-If the embedded player keeps failing, `index.html` also contains a ready-made
+If the embedded player keeps failing, `projects/modcut.html` also contains a ready-made
 **clickable thumbnail** (marked `OPTION B`, commented out). It shows the video's
 YouTube thumbnail with a play button and opens the video on YouTube in a new tab,
 so it can never show Error 153. To switch, follow the instructions in the
@@ -76,17 +108,17 @@ comment: delete the `OPTION A START … OPTION A END` block and un-comment the
 
 ---
 
-## 2. Versions
+## 2. Versions (ModCut)
 
-The **Versions** section has two parts in `index.html`:
+The **Versions** section has two parts in `projects/modcut.html`:
 
 1. A list of buttons (`<ul class="versions__list">`), one per version.
 2. One detail panel (`<article class="version-panel">`) per version.
 
 Each button's `aria-controls` must equal its panel's `id`, for example
 `aria-controls="version-0-1-0"` ↔ `id="version-0-1-0"`. Clicking a button opens
-its panel and closes any other. A link such as `…/#version-0-1-0` opens that
-version directly.
+its panel and closes any other. A link such as `projects/modcut.html#version-0-1-0`
+opens that version directly.
 
 ### Edit the details of a version
 
@@ -121,16 +153,17 @@ No JavaScript changes are needed.
 
 ## 3. Edit the other text
 
-All visible text is in `index.html`, split into commented sections:
-`NAVIGATION`, `HERO`, `VERSIONS`, `ABOUT MY PROCESS`, `FINAL CTA` and `FOOTER`.
+All visible text is in the HTML files, split into commented sections
+(`NAVIGATION`, `HERO`, `PROJECTS`, `MY JOURNEY`, … in `index.html`; `VERSIONS`,
+`ABOUT MY PROCESS`, `FINAL CTA` in `projects/modcut.html`).
 
 - **Tagline**: `hero__tagline` ("Bold edits. Without the busywork.")
 - **Page title and share description**: `<title>`, `<meta name="description">` and the `og:` tags.
-- **Story**: the "How it started" block inside About my process. Keep the age and
-  timeline up to date as time passes.
-- **Microsoft Store link**: appears three times (nav, hero, final CTA). Search for
-  `apps.microsoft.com`.
-- **GitHub link**: in the `FOOTER`.
+- **Story**: the "How it started" block in `projects/modcut.html` and the
+  **My journey** timeline in `index.html`. Keep the age and timeline up to date.
+- **ModCut Microsoft Store link**: appears three times in `projects/modcut.html`
+  (nav, hero, final CTA). Search for `apps.microsoft.com`.
+- **GitHub link**: in the `FOOTER` of every page.
 
 Design tweaks such as the accent colour, fonts and spacing are the variables at the top of
 `assets/css/styles.css` (`--accent`, `--font`, …). Dark-mode colours are in the
@@ -150,8 +183,8 @@ npx serve .                    # Node.js, then open the address it prints
 python -m http.server 8000     # Python, then open http://localhost:8000
 ```
 
-In VS Code, the *Live Server* extension also works. Then open **Versions → 0.1.0**
-and press Play.
+In VS Code, the *Live Server* extension also works. Then open **ModCut → Versions →
+0.1.0** and press Play.
 
 ---
 
@@ -171,5 +204,5 @@ subpath without changes.
 - Motion is subtle and is turned off automatically for visitors who have
   "reduce motion" enabled. Without JavaScript, all version details are simply shown.
 - The site uses the Inter font from Google Fonts and falls back to the system font.
-- ModCut is an independent project and is not affiliated with Apple, Microsoft,
-  CapCut or Adobe. The footer says this on the page.
+- The projects are independent and not affiliated with Apple, Microsoft, CapCut,
+  Adobe or Librus. The footers say this on the pages.

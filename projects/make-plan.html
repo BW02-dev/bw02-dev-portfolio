@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Sends this site's origin to embeds such as YouTube (required, or YouTube shows "Error 153") -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Make Plan v1.3 — a modern calendar · BW02 Dev Portfolio</title>
+  <meta name="description" content="Make Plan is a modern Windows calendar for planning your day in blocks of time, with a natural-language event assistant and 18 languages. A project by bw02-dev.">
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+
+  <!-- Social preview (shown when the link is shared) -->
+  <meta property="og:title" content="Make Plan v1.3 — BW02 Dev Portfolio">
+  <meta property="og:description" content="Your day, built from blocks of time.">
+  <meta property="og:type" content="website">
+
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================ NAVIGATION ============================ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="../index.html" aria-label="BW02 Dev Portfolio, home">BW02 Dev Portfolio</a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="../index.html#projects">All projects</a>
+        <a href="#design">Design</a>
+        <a href="#assistant">Assistant</a>
+        <a href="#learned">What I learned</a>
+        <a href="#role">My role</a>
+      </nav>
+      <!-- When Make Plan has a public Store link, replace href="#video" with it
+           and add target="_blank" rel="noopener" (same in the final CTA). -->
+      <a class="btn btn--small" href="#video">Watch the demo</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- =========================== 1–2. OVERVIEW ========================== -->
+    <section class="hero" id="top">
+      <nav class="breadcrumb reveal" aria-label="Breadcrumb">
+        <a href="../index.html#projects">Projects</a>
+        <span aria-current="page">Make Plan</span>
+      </nav>
+      <p class="eyebrow reveal">A project by bw02-dev · Version 1.3</p>
+      <h1 class="hero__title reveal">Make Plan</h1>
+      <p class="hero__tagline reveal">Your day, built from blocks of time.</p>
+      <p class="hero__lead reveal">
+        A modern calendar and planning app for Windows. It is visually appealing,
+        simple to use and practical for everyday planning.
+      </p>
+
+      <ul class="facts reveal" aria-label="Project facts">
+        <li><span class="facts__value">1.3</span><span class="facts__label">Current version</span></li>
+        <li><span class="facts__value">18</span><span class="facts__label">Languages</span></li>
+        <li><span class="facts__value">Windows</span><span class="facts__label">Desktop app</span></li>
+        <li><span class="facts__value">Electron</span><span class="facts__label">HTML, CSS &amp; JavaScript</span></li>
+      </ul>
+    </section>
+
+    <!-- ========================= 3. VIDEO + VISUALS ======================= -->
+    <section class="section section--tight" id="video" aria-labelledby="video-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">See it in action</p>
+          <h2 class="section-title" id="video-title">Make Plan v1.3.</h2>
+        </header>
+
+        <!--
+          ╔══════════════════════════════════════════════════════════════════╗
+          ║  YOUTUBE VIDEO FOR MAKE PLAN v1.3 (not published yet)            ║
+          ║                                                                  ║
+          ║  When the video is ready:                                        ║
+          ║  1. Delete the PLACEHOLDER block below.                          ║
+          ║  2. Un-comment the PLAYER block and replace VIDEO_ID (twice)     ║
+          ║     with the real ID, e.g. youtu.be/abc123XYZ → abc123XYZ.       ║
+          ║  Same rules as ModCut: embed URL, keep referrerpolicy, no        ║
+          ║  autoplay. See README.md → section 1.                            ║
+          ╚══════════════════════════════════════════════════════════════════╝
+        -->
+        <!-- PLACEHOLDER START -->
+        <div class="video-frame video-placeholder reveal">
+          <div class="video-placeholder__inner">
+            <span class="video-placeholder__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+            </span>
+            <p class="video-placeholder__title">Video presentation of Make Plan v1.3</p>
+            <p class="video-placeholder__note">Coming soon</p>
+          </div>
+        </div>
+        <!-- PLACEHOLDER END -->
+
+        <!-- PLAYER START
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/VIDEO_ID"
+            title="Make Plan v1.3 video presentation"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+        <p class="video-caption">
+          <span class="video-caption__label">Make Plan v1.3 presentation</span>
+          <a href="https://youtu.be/VIDEO_ID" target="_blank" rel="noopener">Watch on YouTube</a>
+        </p>
+        PLAYER END -->
+
+        <!-- Screenshots: assets/img/make-plan/. Click opens the full image. -->
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--wide reveal">
+            <a href="../assets/img/make-plan/week-view.jpg" target="_blank" rel="noopener">
+              <img src="../assets/img/make-plan/week-view.jpg" alt="Make Plan week view: events shown as time blocks on a dark, glass-like timeline" loading="lazy" width="1600" height="900">
+            </a>
+            <figcaption>Week view: each event is a block whose height matches its duration.</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <a href="../assets/img/make-plan/month-view.jpg" target="_blank" rel="noopener">
+              <img src="../assets/img/make-plan/month-view.jpg" alt="Make Plan month view with the event assistant panel open" loading="lazy" width="1600" height="900">
+            </a>
+            <figcaption>Month view with the event assistant.</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <a href="../assets/img/make-plan/day-view.jpg" target="_blank" rel="noopener">
+              <img src="../assets/img/make-plan/day-view.jpg" alt="Make Plan day view with a mini calendar and quick-add panel" loading="lazy" width="1600" height="900">
+            </a>
+            <figcaption>Day view with quick add.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 4. THE IDEA =========================== -->
+    <section class="section section--alt" id="idea" aria-labelledby="idea-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">The idea</p>
+          <h2 class="section-title" id="idea-title">A calendar I would actually enjoy using.</h2>
+          <p class="section-lead">
+            Make Plan started with a simple need of my own. It grew through
+            iterative development into a full planning app.
+          </p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <h3 class="step__title">A real need</h3>
+            <p>I needed a good calendar app, but the options I found were paid, visually outdated, or not as simple and modern as I wanted.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <h3 class="step__title">A gap</h3>
+            <p>I couldn't find the kind of calendar I was looking for in the Microsoft Store, so I decided to build my own.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <h3 class="step__title">A first concept</h3>
+            <p>I worked with AI to shape an initial concept: a modern calendar with a clean interface and practical features.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">4</span>
+            <h3 class="step__title">Iteration</h3>
+            <p>I kept using the app, noticing what was missing, and adding features and improvements version by version.</p>
+          </li>
+        </ol>
+
+        <div class="story reveal">
+          <h3 class="story__title">The product vision</h3>
+          <p>
+            I wanted an app that I would genuinely enjoy using myself, and that could
+            also be useful to other people. Make Plan shows your day as blocks on a
+            timeline, so you can see where the day is full and where there is still time.
+            It has no account, no ads and no cloud: everything stays on your computer.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= 5. UI/UX & DESIGN ======================== -->
+    <section class="section" id="design" aria-labelledby="design-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">UI/UX and visual design</p>
+          <h2 class="section-title" id="design-title">Beautiful, but never complicated.</h2>
+          <p class="section-lead">
+            Working on ModCut taught me how to communicate visual requirements to AI tools.
+            For Make Plan, I started with references rather than descriptions alone.
+          </p>
+        </header>
+
+        <div class="contrib-grid">
+          <article class="contrib reveal">
+            <p class="contrib__label">01 · Reference analysis</p>
+            <h3 class="contrib__title">An iOS video as the design brief</h3>
+            <p>
+              I added a video of iOS's visual style and animations to the project's resources
+              and asked Claude Code to analyze it and use it as inspiration for Make Plan's interface.
+            </p>
+            <ul>
+              <li>iOS interface design</li>
+              <li>Liquid Glass aesthetics</li>
+              <li>Smooth animations and transitions</li>
+              <li>Clean layouts and modern visual effects</li>
+            </ul>
+          </article>
+
+          <article class="contrib reveal">
+            <p class="contrib__label">02 · Layout research</p>
+            <h3 class="contrib__title">A timetable that is easy to read</h3>
+            <p>
+              I also drew on Librus Synergia, the school platform, and how it presents
+              its timetable. I liked how simple and organized its calendar-like schedule is,
+              and used some of those ideas in Make Plan's day and week layouts.
+            </p>
+          </article>
+
+          <article class="contrib contrib--wide reveal">
+            <div>
+              <p class="contrib__label">03 · Design decision</p>
+              <h3 class="contrib__title">Simplicity comes first</h3>
+              <p>
+                Visual effects should never make everyday planning harder. The result is a dark,
+                monochrome interface with translucent, softly blurred panels, subtle light
+                borders and large rounded corners. The most important things, such as the main button,
+                today's date and important events, are white on black so they stand out.
+              </p>
+            </div>
+            <p class="contrib__stat">
+              <span class="contrib__stat-value">3</span>
+              <span class="contrib__stat-note">views (Month, Week and Day) with one consistent visual language</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. NATURAL-LANGUAGE ASSISTANT ================ -->
+    <section class="section section--alt" id="assistant" aria-labelledby="assistant-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Natural-language event assistant</p>
+          <h2 class="section-title" id="assistant-title">Just say what you need to plan.</h2>
+          <p class="section-lead">
+            Make Plan does more than display a calendar. You can create events by writing
+            a normal sentence, so planning takes less time and less manual input.
+          </p>
+        </header>
+
+        <div class="split">
+          <div class="reveal">
+            <ol class="flow flow--large" aria-label="How the assistant works">
+              <li><span>You write: <q>Tomorrow at 12:00 I have a dentist appointment.</q></span></li>
+              <li>The assistant finds the date, time and title</li>
+              <li>It shows a summary for you to check</li>
+              <li>You confirm, and the event is added</li>
+            </ol>
+            <div class="version-block">
+              <p>
+                The assistant recognizes the title, date, time, duration, all-day events,
+                "important" events and reminders. If something is missing or ambiguous,
+                it asks a follow-up question and suggests answers instead of guessing.
+                Nothing is added until you confirm. A global shortcut (<kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>N</kbd>)
+                opens it from any program.
+              </p>
+              <p class="note">
+                <strong>How it works under the hood:</strong> in version 1.3, the assistant runs
+                entirely on the user's computer, using rule-based language parsing rather than a cloud
+                AI model. The app labels it "Local · no AI". It currently understands English and Polish.
+              </p>
+            </div>
+          </div>
+          <figure class="gallery__item reveal">
+            <a href="../assets/img/make-plan/assistant.jpg" target="_blank" rel="noopener">
+              <img src="../assets/img/make-plan/assistant.jpg" alt="The Make Plan event assistant showing a parsed dentist appointment with date, duration and reminder, waiting for confirmation" loading="lazy" width="1600" height="900">
+            </a>
+            <figcaption>The assistant shows what it understood before adding anything.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= PRACTICAL FEATURES ========================= -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Practical features</p>
+          <h2 class="section-title" id="features-title">Added one real need at a time.</h2>
+          <p class="section-lead">
+            While using Make Plan, I kept finding things that would make it more convenient,
+            and added them iteratively. For example, you can clear the entire calendar in one step,
+            with a warning first and an Undo afterwards.
+          </p>
+        </header>
+
+        <ul class="feature-grid">
+          <li class="feature reveal"><h3>Drag-to-plan timeline</h3><p>Draw, move and resize event blocks in 15-minute steps.</p></li>
+          <li class="feature reveal"><h3>Clear entire calendar</h3><p>A clearly separated action that asks for confirmation and can be undone.</p></li>
+          <li class="feature reveal"><h3>Undo everywhere</h3><p>Every change saves instantly and can be undone.</p></li>
+          <li class="feature reveal"><h3>Recurring events</h3><p>Daily, weekly, monthly or yearly. Edit one occurrence or the whole series.</p></li>
+          <li class="feature reveal"><h3>Reminders</h3><p>Windows notifications, even when the window is closed to the system tray.</p></li>
+          <li class="feature reveal"><h3>Desktop widget</h3><p>Today and upcoming events, always visible on the desktop.</p></li>
+          <li class="feature reveal"><h3>Focus &amp; habits</h3><p>A built-in Pomodoro timer and a daily habit tracker with streaks.</p></li>
+          <li class="feature reveal"><h3>Checklists &amp; attachments</h3><p>Split an event into steps and attach files to it.</p></li>
+          <li class="feature reveal"><h3>Import from other calendars</h3><p>Step-by-step import from Google, Outlook and Apple calendars via .ics or .zip files.</p></li>
+          <li class="feature reveal"><h3>Backups &amp; export</h3><p>Full .json backups and standard .ics export, all done locally.</p></li>
+          <li class="feature reveal"><h3>First-run tour</h3><p>A short 7-step walkthrough of the main features.</p></li>
+          <li class="feature reveal"><h3>Keyboard shortcuts</h3><p>Switch views, navigate dates and add events from the keyboard.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================== 7. LOCALIZATION ========================= -->
+    <section class="section section--alt" id="localization" aria-labelledby="localization-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Internationalization and localization</p>
+          <h2 class="section-title" id="localization-title">18 languages, chosen from real data.</h2>
+          <p class="section-lead">
+            After the release, I checked the download statistics and saw that people in
+            many different countries were downloading Make Plan. I used that to decide which
+            languages to support next.
+          </p>
+        </header>
+
+        <div class="version-panel__grid split--top">
+          <div class="reveal">
+            <ul class="skill-tags lang-tags" aria-label="Supported languages">
+              <li>Arabic (Egypt)</li>
+              <li>Chinese (Simplified)</li>
+              <li>Dutch</li>
+              <li>English (United States)</li>
+              <li>French</li>
+              <li>German</li>
+              <li>Hindi</li>
+              <li>Indonesian</li>
+              <li>Italian</li>
+              <li>Japanese</li>
+              <li>Korean</li>
+              <li>Polish</li>
+              <li>Portuguese (Brazil)</li>
+              <li>Russian</li>
+              <li>Spanish (Spain)</li>
+              <li>Swedish</li>
+              <li>Turkish</li>
+              <li>Ukrainian</li>
+            </ul>
+          </div>
+          <div class="version-block reveal">
+            <h3 class="version-block__title">More than translated text</h3>
+            <ul>
+              <li>On first launch, the app matches the Windows display language</li>
+              <li>Dates, times and the first day of the week follow each language's conventions</li>
+              <li>Arabic uses a full right-to-left layout</li>
+            </ul>
+            <p class="note">
+              <strong>My role:</strong> I identified the need from the download data,
+              planned which languages to support, and directed and reviewed the implementation,
+              which was done with AI coding agents.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= 8. PERFORMANCE =========================== -->
+    <section class="section" id="performance" aria-labelledby="performance-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Performance optimization</p>
+          <h2 class="section-title" id="performance-title">Lighter where it counts.</h2>
+          <p class="section-lead">
+            As Make Plan grew, it started to feel too heavy. Because it is built with Electron,
+            I worked with Claude Code to find unnecessary overhead and remove it wherever possible.
+          </p>
+        </header>
+
+        <ul class="stats reveal" aria-label="Build sizes, version 1.1.0 compared with 1.3.0">
+          <li class="stat">
+            <span class="stat__value">359 → 325 MB</span>
+            <span class="stat__label">Installed app size</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value">121.9 → 116.1 MB</span>
+            <span class="stat__label">Installer download</span>
+          </li>
+          <li class="stat">
+            <span class="stat__value">55 → 19</span>
+            <span class="stat__label">Bundled Chromium language packs</span>
+          </li>
+        </ul>
+        <p class="stats__source">Versions 1.1.0 → 1.3.0, measured on the project's own Windows x64 builds.</p>
+
+        <div class="contrib-grid">
+          <article class="contrib reveal">
+            <p class="contrib__label">What changed</p>
+            <h3 class="contrib__title">Removing what the app didn't need</h3>
+            <ul>
+              <li>Only the language packs for the 18 supported languages (plus an English fallback)</li>
+              <li>Maximum compression for the installer and portable version</li>
+              <li>Spell checking turned off, so each window uses less memory</li>
+              <li>The calendar window is fully closed when hidden in the tray. A small background window handles reminders</li>
+              <li>The widget only refreshes once a minute or when the data changes</li>
+            </ul>
+          </article>
+          <article class="contrib reveal">
+            <p class="contrib__label">Trade-offs</p>
+            <h3 class="contrib__title">Knowing where to stop</h3>
+            <p>
+              Most of the size is Electron's built-in Chromium engine. Make Plan's own code is
+              under 1 MB. Some further savings, such as turning off GPU acceleration or removing
+              graphics libraries, would have hurt the smooth blur effects or risked crashes on some
+              graphics cards, so I deliberately kept them.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE: HOW EARLIER PROJECTS HELPED ========== -->
+    <section class="section section--alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Built on earlier experience</p>
+          <h2 class="section-title" id="experience-title">Fewer prompts, clearer direction.</h2>
+          <p class="section-lead">
+            Before Make Plan, I had spent time developing
+            <a href="modcut.html">ModCut</a> and experimenting with game development in Unity.
+            By the time I started Make Plan, I needed fewer prompts and was much better at
+            explaining exactly what I wanted.
+          </p>
+        </header>
+
+        <ul class="skill-tags reveal" aria-label="What earlier projects taught me">
+          <li>Communicating requirements to AI coding agents</li>
+          <li>Describing visual designs precisely</li>
+          <li>Breaking big ideas into smaller tasks</li>
+          <li>Evaluating generated solutions</li>
+          <li>Spotting problems and requesting improvements</li>
+          <li>Making product and design decisions</li>
+          <li>Working through many iterations</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================= 9. WHAT I LEARNED ======================== -->
+    <section class="section" id="learned" aria-labelledby="learned-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">What I learned</p>
+          <h2 class="section-title" id="learned-title">Skills I built on Make Plan.</h2>
+        </header>
+
+        <div class="learn-grid">
+          <article class="learn reveal">
+            <h3>Product ideation</h3>
+            <p>I turned my own frustration with existing calendars into a clear product idea and vision.</p>
+          </article>
+          <article class="learn reveal">
+            <h3>Identifying user needs</h3>
+            <p>I used the app daily and turned real problems into features, such as clearing the whole calendar.</p>
+          </article>
+          <article class="learn reveal">
+            <h3>UI/UX direction</h3>
+            <p>I set a design direction that balances a polished, modern look with everyday simplicity.</p>
+          </article>
+          <article class="learn reveal">
+            <h3>Visual reference analysis</h3>
+            <p>I gave an AI agent video and layout references instead of describing the design only in words.</p>
+          </article>
+          <article class="learn reveal">
+            <h3>Natural-language interaction</h3>
+            <p>I designed an assistant flow that understands a sentence, asks when unsure and always confirms first.</p>
+          </article>
+          <article class="learn reveal">
+            <h3>Data-driven localization</h3>
+            <p>I used download statistics by country to plan support for 18 languages.</p>
+          </article>
+          <article class="learn reveal">
+            <h3>Application optimization</h3>
+            <p>I cut unnecessary weight from an Electron app and learned where the platform's limits are.</p>
+          </article>
+          <article class="learn reveal">
+            <h3>Technical communication</h3>
+            <p>I wrote precise, testable instructions for AI coding agents, so I needed fewer rounds of corrections.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 10. MY ROLE & PROCESS ======================== -->
+    <section class="section section--alt" id="role" aria-labelledby="role-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">My role and development process</p>
+          <h2 class="section-title" id="role-title">I direct the product. AI helps build it.</h2>
+          <p class="section-lead">
+            Make Plan was built with AI-assisted development. I did not write every line of
+            code by hand. I took responsibility for the direction, the decisions and the result.
+          </p>
+        </header>
+
+        <div class="version-panel__grid role reveal">
+          <div class="version-block">
+            <h3 class="role__title">What I was responsible for</h3>
+            <ul class="role__list">
+              <li>Coming up with the original idea</li>
+              <li>Defining the product vision</li>
+              <li>Identifying problems and desired features</li>
+              <li>Choosing the visual references and design direction</li>
+              <li>Evaluating AI-generated suggestions</li>
+              <li>Making the product decisions</li>
+              <li>Planning improvements</li>
+              <li>Reviewing and testing the application</li>
+              <li>Directing AI agents during implementation</li>
+            </ul>
+          </div>
+          <div class="version-block role__note">
+            <h3 class="role__title">How AI tools fit in</h3>
+            <p>
+              Claude Code and other AI tools helped with the coding and the technical
+              implementation.
+            </p>
+            <p>
+              I set the goals and the references, checked every result in the running app,
+              and asked for changes until it worked and looked the way I intended.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ FINAL CTA ============================= -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta__inner reveal">
+        <h2 class="cta__title" id="cta-title">Plan your days.</h2>
+        <p class="cta__lead">Make Plan v1.3 for Windows.</p>
+        <a class="btn btn--large" href="#video">Watch the demo</a>
+        <p class="cta__more"><a class="link-arrow" href="modcut.html">Previous project: ModCut</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__by">
+        Designed and directed by <strong>bw02-dev</strong>
+        · <a href="../index.html">BW02 Dev Portfolio</a>
+        · <a href="https://github.com/BW02-dev" target="_blank" rel="noopener">GitHub</a>
+      </p>
+      <p class="footer__note">
+        Make Plan is an independent project. It is not affiliated with or endorsed by
+        Apple, Microsoft or Librus. Product names are mentioned only for reference.
+      </p>
+      <p class="footer__copy">© <span id="year">2026</span> bw02-dev</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
