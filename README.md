@@ -10,6 +10,7 @@ dependencies, ready for GitHub Pages.
 ├── projects/
 │   ├── modcut.html          ← ModCut: versions, videos, milestones, process
 │   ├── make-plan.html       ← Make Plan v1.3 (video placeholder until the video is ready)
+│   ├── azezse.html          ← Azezse web platform (text cover until a screenshot is added)
 │   └── _template.html       ← starting point for a new project page
 ├── assets/
 │   ├── css/styles.css       ← shared design (colours, fonts, spacing at the top)

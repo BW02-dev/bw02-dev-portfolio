@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Azezse — anime clips for video editors · BW02 Dev Portfolio</title>
+  <meta name="description" content="Azezse is a web platform for anime video editors, offering ready-to-use, color-graded anime clips to download. A project by bw02-dev.">
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+
+  <!-- Social preview (shown when the link is shared) -->
+  <meta property="og:title" content="Azezse — BW02 Dev Portfolio">
+  <meta property="og:description" content="Ready-to-use anime clips, so editors can spend their time on the edit.">
+  <meta property="og:type" content="website">
+
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================ NAVIGATION ============================ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="../index.html" aria-label="BW02 Dev Portfolio, home">BW02 Dev Portfolio</a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="../index.html#projects">All projects</a>
+        <a href="#idea">The idea</a>
+        <a href="#features">Features</a>
+        <a href="#role">My role</a>
+      </nav>
+      <a class="btn btn--small" href="https://www.azezse.pl" target="_blank" rel="noopener">Visit the site</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================= OVERVIEW ============================= -->
+    <section class="hero" id="top">
+      <nav class="breadcrumb reveal" aria-label="Breadcrumb">
+        <a href="../index.html#projects">Projects</a>
+        <span aria-current="page">Azezse</span>
+      </nav>
+      <p class="eyebrow reveal">A project by bw02-dev · Web platform</p>
+      <h1 class="hero__title reveal">Azezse</h1>
+      <p class="hero__tagline reveal">Anime clips, ready for the edit.</p>
+      <p class="hero__lead reveal">
+        A web platform made for anime video editors. Editors can download ready-to-use
+        anime clips that I prepare and color-grade myself, so they can spend their time
+        on the edit instead of on preparing footage.
+      </p>
+      <div class="hero__actions reveal">
+        <a class="btn" href="https://www.azezse.pl" target="_blank" rel="noopener">Visit azezse.pl</a>
+        <a class="link-arrow" href="#features">What's live and what's planned</a>
+      </div>
+
+      <ul class="facts reveal" aria-label="Project facts">
+        <li><span class="facts__value">Web</span><span class="facts__label">Platform, in Polish</span></li>
+        <li><span class="facts__value">Free</span><span class="facts__label">Clip library, with a free account</span></li>
+        <li><span class="facts__value">Up to 8K</span><span class="facts__label">MP4 clips, up to 60 FPS</span></li>
+        <li><span class="facts__value">Soon</span><span class="facts__label">Paid AMV section</span></li>
+      </ul>
+    </section>
+
+    <!-- ========================= SITE PREVIEW ============================= -->
+    <!--
+      SCREENSHOT OF AZEZSE (optional)
+      Save a screenshot as assets/img/azezse/home.jpg (about 1600 × 900 px), then replace
+      the whole "preview-cover" <a> block below with:
+
+        <figure class="gallery__item reveal">
+          <a href="https://www.azezse.pl" target="_blank" rel="noopener">
+            <img src="../assets/img/azezse/home.jpg" alt="The Azezse home page with the latest anime clips" loading="lazy" width="1600" height="900">
+          </a>
+          <figcaption>The Azezse home page.</figcaption>
+        </figure>
+
+      You can use the same image on the project card in index.html.
+    -->
+    <section class="section section--tight" id="preview" aria-labelledby="preview-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">See it live</p>
+          <h2 class="section-title" id="preview-title">Azezse Clips.</h2>
+        </header>
+
+        <a class="video-frame preview-cover reveal" href="https://www.azezse.pl" target="_blank" rel="noopener">
+          <span class="preview-cover__inner">
+            <span class="preview-cover__eyebrow">Anime clips for editors</span>
+            <span class="preview-cover__wordmark">AZEZSE CLIPS</span>
+            <span class="preview-cover__link">www.azezse.pl ↗</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================ THE IDEA ============================== -->
+    <section class="section section--alt" id="idea" aria-labelledby="idea-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">The problem and the idea</p>
+          <h2 class="section-title" id="idea-title">Less preparation, more editing.</h2>
+          <p class="section-lead">
+            Azezse comes from my own experience making anime edits. Most of the time
+            went into preparing the clips, not into the edit itself.
+          </p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">1</span>
+            <h3 class="step__title">Recording</h3>
+            <p>For every edit, I recorded the scenes I needed myself, using OBS.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">2</span>
+            <h3 class="step__title">Preparing</h3>
+            <p>Then I cut the clips, applied color grading and created slow-motion effects.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">3</span>
+            <h3 class="step__title">Repeating</h3>
+            <p>I repeated the same preparation steps for every project. One edit could take around three hours.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">4</span>
+            <h3 class="step__title">A platform</h3>
+            <p>So I built a place where editors can download clips that are already prepared and color-graded.</p>
+          </li>
+        </ol>
+
+        <div class="story reveal">
+          <h3 class="story__title">The solution</h3>
+          <p>
+            Instead of every editor repeating the same preparation work, I prepare the clips
+            once: I select the scenes, color-grade them, make the editing adjustments and upload
+            them to Azezse. Editors find the scene they need, download it and go straight to
+            their own edit.
+          </p>
+          <p>
+            The platform has two sections: a <strong>free clip library</strong>, which is live,
+            and a <strong>paid AMV section</strong> for finished anime edits, which is still being prepared.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURES: LIVE VS PLANNED ==================== -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Features</p>
+          <h2 class="section-title" id="features-title">What's live, and what's next.</h2>
+          <p class="section-lead">
+            The free clip library is available now. The paid AMV marketplace is planned:
+            its payment integration works, but no products have been published yet.
+          </p>
+        </header>
+
+        <h3 class="status-head reveal"><span class="status status--live">Available now</span> Free anime clips</h3>
+        <ul class="feature-grid">
+          <li class="feature reveal"><h3>Clip library</h3><p>Browse ready-to-use anime clips, with the latest ones on the home page.</p></li>
+          <li class="feature reveal"><h3>Color-graded clips</h3><p>Each clip is prepared, color-graded and adjusted by me before it is uploaded.</p></li>
+          <li class="feature reveal"><h3>Clip pages</h3><p>Each clip has its own page with the anime, characters, resolution, frame rate, file size and length.</p></li>
+          <li class="feature reveal"><h3>Search</h3><p>Find a clip by anime, character or title.</p></li>
+          <li class="feature reveal"><h3>Free account</h3><p>A free account gives access to the whole clip library.</p></li>
+          <li class="feature reveal"><h3>Ready for editing</h3><p>MP4 files in up to 4K or 8K and up to 60 FPS, depending on the clip.</p></li>
+        </ul>
+
+        <h3 class="status-head reveal"><span class="status status--planned">Planned</span> Paid AMV section</h3>
+        <div class="version-panel__grid reveal">
+          <div class="version-block">
+            <h3 class="version-block__title">AMV marketplace</h3>
+            <p>
+              A section where users will be able to buy finished anime edits (AMVs).
+              On the site it currently shows a "coming soon" page.
+            </p>
+          </div>
+          <div class="version-block">
+            <h3 class="version-block__title">Current status</h3>
+            <ul>
+              <li>Stripe payment integration: configured and working</li>
+              <li>AMV products: none published yet</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= TECHNOLOGIES ============================= -->
+    <section class="section section--alt" id="tech" aria-labelledby="tech-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Technologies</p>
+          <h2 class="section-title" id="tech-title">What Azezse runs on.</h2>
+          <p class="section-lead">
+            Azezse is my first web platform. I configured the services behind it myself.
+          </p>
+        </header>
+
+        <div class="contrib-grid">
+          <article class="contrib reveal">
+            <p class="contrib__label">Hosting and data</p>
+            <h3 class="contrib__title">Vercel and Supabase</h3>
+            <p>
+              The site is deployed on Vercel. Supabase provides the backend services
+              for the platform.
+            </p>
+          </article>
+          <article class="contrib reveal">
+            <p class="contrib__label">Payments</p>
+            <h3 class="contrib__title">Stripe</h3>
+            <p>
+              Stripe handles payments for the paid AMV section. The integration works and is
+              ready for when the first products are published.
+            </p>
+          </article>
+          <article class="contrib contrib--wide reveal">
+            <div>
+              <p class="contrib__label">Automation</p>
+              <h3 class="contrib__title">A script that builds the clip index</h3>
+              <p>
+                Adding clips by hand meant updating the list of clips every time. I created a
+                JavaScript script that reads the files in the clips directory and automatically
+                generates the TypeScript clip index the site uses.
+              </p>
+            </div>
+            <ul class="tech-tags" aria-label="Technologies">
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>Supabase</li>
+              <li>Vercel</li>
+              <li>Stripe</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= WHAT I LEARNED =========================== -->
+    <section class="section" id="learned" aria-labelledby="learned-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">What I learned</p>
+          <h2 class="section-title" id="learned-title">Skills I built on Azezse.</h2>
+        </header>
+
+        <div class="learn-grid">
+          <article class="learn reveal">
+            <h3>Turning a problem into a product</h3>
+            <p>I took a slow, repetitive part of my own editing work and designed a platform around it.</p>
+          </article>
+          <article class="learn reveal">
+            <h3>Web services setup</h3>
+            <p>I configured Supabase, Vercel and Stripe and connected them into one working platform.</p>
+          </article>
+          <article class="learn reveal">
+            <h3>Automation</h3>
+            <p>I replaced a manual step with a script that generates the clip index from the files.</p>
+          </article>
+          <article class="learn reveal">
+            <h3>Debugging with AI tools</h3>
+            <p>I found recurring bugs through testing and explained them clearly enough to get them fixed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= MY ROLE & PROCESS ========================== -->
+    <section class="section section--alt" id="role" aria-labelledby="role-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">My role and development process</p>
+          <h2 class="section-title" id="role-title">I created the product and directed the build.</h2>
+          <p class="section-lead">
+            Azezse was built with AI-assisted development. I did not write every line of code by
+            hand. I defined what to build, directed the implementation, reviewed and tested the
+            results, and prepared all of the clips.
+          </p>
+        </header>
+
+        <div class="version-panel__grid role reveal">
+          <div class="version-block">
+            <h3 class="role__title">What I was responsible for</h3>
+            <ul class="role__list">
+              <li>Coming up with the original product concept</li>
+              <li>Designing and directing the platform's functionality</li>
+              <li>Organizing the project structure and files</li>
+              <li>Configuring Supabase, Vercel and Stripe</li>
+              <li>Preparing, color-grading and uploading the anime clips</li>
+              <li>Creating the script that generates the TypeScript clip index</li>
+              <li>Testing the application and identifying recurring bugs</li>
+              <li>Directing AI coding tools and reviewing their output</li>
+            </ul>
+          </div>
+          <div class="version-block role__note">
+            <h3 class="role__title">How AI tools fit in</h3>
+            <p>
+              AI coding tools helped write the implementation. I defined the requirements,
+              reviewed the generated code, explained the problems I found and asked for
+              improvements until it worked the way I intended.
+            </p>
+            <p class="note">
+              <strong>My estimate:</strong> about 80% of the overall project work was mine:
+              the concept, direction, configuration, content, testing and problem-solving.
+              About 20% was AI assistance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ FINAL CTA ============================= -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta__inner reveal">
+        <h2 class="cta__title" id="cta-title">Your next edit starts here.</h2>
+        <p class="cta__lead">Free anime clips for editors, on the web.</p>
+        <a class="btn btn--large" href="https://www.azezse.pl" target="_blank" rel="noopener">
+          Visit azezse.pl
+        </a>
+        <p class="cta__more"><a class="link-arrow" href="make-plan.html">Previous project: Make Plan</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__by">
+        Designed and directed by <strong>bw02-dev</strong>
+        · <a href="../index.html">BW02 Dev Portfolio</a>
+        · <a href="https://github.com/BW02-dev" target="_blank" rel="noopener">GitHub</a>
+      </p>
+      <p class="footer__note">
+        Azezse is an independent project. It is not affiliated with or endorsed by
+        Supabase, Vercel or Stripe. Product names are mentioned only for reference.
+      </p>
+      <p class="footer__copy">© <span id="year">2026</span> bw02-dev</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
