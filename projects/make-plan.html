@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Sends this site's origin to embeds such as YouTube (required, or YouTube shows "Error 153") -->
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Make Plan v1.3 — a modern calendar · BW02 Dev Portfolio</title>
-  <meta name="description" content="Make Plan is a modern Windows calendar for planning your day in blocks of time, with a natural-language event assistant and 18 languages. A project by bw02-dev.">
+  <title>Make Plan v1.6 — a modern calendar · BW02 Dev Portfolio</title>
+  <meta name="description" content="Make Plan is a modern Windows calendar for planning your day in blocks of time, with a natural-language event assistant, customizable themes and 18 languages. A project by bw02-dev.">
   <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 
   <!-- Social preview (shown when the link is shared) -->
-  <meta property="og:title" content="Make Plan v1.3 — BW02 Dev Portfolio">
+  <meta property="og:title" content="Make Plan v1.6 — BW02 Dev Portfolio">
   <meta property="og:description" content="Your day, built from blocks of time.">
   <meta property="og:type" content="website">
 
@@ -49,12 +49,13 @@
         <a href="../index.html#projects">Projects</a>
         <span aria-current="page">Make Plan</span>
       </nav>
-      <p class="eyebrow reveal">A project by bw02-dev · Version 1.3</p>
+      <p class="eyebrow reveal">A project by bw02-dev · Version 1.6</p>
       <h1 class="hero__title reveal">Make Plan</h1>
       <p class="hero__tagline reveal">Your day, built from blocks of time.</p>
       <p class="hero__lead reveal">
         A modern calendar and planning app for Windows. It is visually appealing,
-        simple to use and practical for everyday planning.
+        simple to use and practical for everyday planning, with customizable themes
+        that let you change how it looks.
       </p>
       <div class="hero__actions reveal">
         <a class="btn" href="https://apps.microsoft.com/detail/9NWNR4L4X24H?hl=en-us&amp;gl=PL&amp;ocid=pdpshare" target="_blank" rel="noopener">
@@ -64,7 +65,7 @@
       </div>
 
       <ul class="facts reveal" aria-label="Project facts">
-        <li><span class="facts__value">1.3</span><span class="facts__label">Current version</span></li>
+        <li><span class="facts__value">1.6</span><span class="facts__label">Current version</span></li>
         <li><span class="facts__value">18</span><span class="facts__label">Languages</span></li>
         <li><span class="facts__value">Windows</span><span class="facts__label">Desktop app</span></li>
         <li><span class="facts__value">Electron</span><span class="facts__label">HTML, CSS &amp; JavaScript</span></li>
@@ -75,49 +76,27 @@
     <section class="section section--tight" id="video" aria-labelledby="video-title">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">See it in action</p>
-          <h2 class="section-title" id="video-title">Make Plan v1.3.</h2>
+          <p class="eyebrow">Project demo · Version 1.6</p>
+          <h2 class="section-title" id="video-title">Watch Make Plan in action.</h2>
         </header>
 
-        <!--
-          ╔══════════════════════════════════════════════════════════════════╗
-          ║  YOUTUBE VIDEO FOR MAKE PLAN v1.3 (not published yet)            ║
-          ║                                                                  ║
-          ║  When the video is ready:                                        ║
-          ║  1. Delete the PLACEHOLDER block below.                          ║
-          ║  2. Un-comment the PLAYER block and replace VIDEO_ID (twice)     ║
-          ║     with the real ID, e.g. youtu.be/abc123XYZ → abc123XYZ.       ║
-          ║  Same rules as ModCut: embed URL, keep referrerpolicy, no        ║
-          ║  autoplay. See README.md → section 1.                            ║
-          ╚══════════════════════════════════════════════════════════════════╝
-        -->
-        <!-- PLACEHOLDER START -->
-        <div class="video-frame video-placeholder reveal">
-          <div class="video-placeholder__inner">
-            <span class="video-placeholder__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
-            </span>
-            <p class="video-placeholder__title">Video presentation of Make Plan v1.3</p>
-            <p class="video-placeholder__note">Coming soon</p>
-          </div>
-        </div>
-        <!-- PLACEHOLDER END -->
-
-        <!-- PLAYER START
+        <!-- YOUTUBE VIDEO FOR MAKE PLAN v1.6
+             To change it, replace the video ID in BOTH the iframe src and the
+             "Watch on YouTube" link. Keep referrerpolicy as it is, or YouTube shows
+             "Error 153". See README.md → section 1. -->
         <div class="video-frame">
           <iframe
-            src="https://www.youtube.com/embed/VIDEO_ID"
-            title="Make Plan v1.3 video presentation"
+            src="https://www.youtube.com/embed/o51RqDmwcI0"
+            title="Make Plan v1.6 project demo"
             loading="lazy"
             referrerpolicy="strict-origin-when-cross-origin"
             allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe>
         </div>
         <p class="video-caption">
-          <span class="video-caption__label">Make Plan v1.3 presentation</span>
-          <a href="https://youtu.be/VIDEO_ID" target="_blank" rel="noopener">Watch on YouTube</a>
+          <span class="video-caption__label">Make Plan v1.6 demo</span>
+          <a href="https://youtu.be/o51RqDmwcI0" target="_blank" rel="noopener">Watch on YouTube</a>
         </p>
-        PLAYER END -->
 
         <!-- Screenshots: assets/img/make-plan/. Click opens the full image. -->
         <div class="gallery">
@@ -277,7 +256,7 @@
                 opens it from any program.
               </p>
               <p class="note">
-                <strong>How it works under the hood:</strong> in version 1.3, the assistant runs
+                <strong>How it works under the hood:</strong> the assistant runs
                 entirely on the user's computer, using rule-based language parsing rather than a cloud
                 AI model. The app labels it "Local · no AI". It currently understands English and Polish.
               </p>
@@ -307,6 +286,8 @@
         </header>
 
         <ul class="feature-grid">
+          <li class="feature reveal"><h3>Customizable themes</h3><p>Change the app's visual appearance and switch between different styles.</p></li>
+          <li class="feature reveal"><h3>Christmas theme</h3><p>A special theme that gives the whole app a festive holiday look.</p></li>
           <li class="feature reveal"><h3>Drag-to-plan timeline</h3><p>Draw, move and resize event blocks in 15-minute steps.</p></li>
           <li class="feature reveal"><h3>Clear entire calendar</h3><p>A clearly separated action that asks for confirmation and can be undone.</p></li>
           <li class="feature reveal"><h3>Undo everywhere</h3><p>Every change saves instantly and can be undone.</p></li>
@@ -388,7 +369,7 @@
           </p>
         </header>
 
-        <ul class="stats reveal" aria-label="Build sizes, version 1.1.0 compared with 1.3.0">
+        <ul class="stats reveal" aria-label="Build sizes before and after optimization">
           <li class="stat">
             <span class="stat__value">359 → 325 MB</span>
             <span class="stat__label">Installed app size</span>
@@ -402,7 +383,7 @@
             <span class="stat__label">Bundled Chromium language packs</span>
           </li>
         </ul>
-        <p class="stats__source">Versions 1.1.0 → 1.3.0, measured on the project's own Windows x64 builds.</p>
+        <p class="stats__source">Before and after optimization, measured on the project's own Windows x64 builds.</p>
 
         <div class="contrib-grid">
           <article class="contrib reveal">
@@ -521,6 +502,7 @@
               <li>Defining the product vision</li>
               <li>Identifying problems and desired features</li>
               <li>Choosing the visual references and design direction</li>
+              <li>Introducing customizable themes, including the Christmas theme</li>
               <li>Evaluating AI-generated suggestions</li>
               <li>Making the product decisions</li>
               <li>Planning improvements</li>
@@ -539,6 +521,21 @@
               and asked for changes until it worked and looked the way I intended.
             </p>
           </div>
+        </div>
+
+        <div class="contrib-grid">
+          <article class="contrib contrib--wide reveal">
+            <div>
+              <p class="contrib__label">My contribution · Product idea</p>
+              <h3 class="contrib__title">Customizable Themes</h3>
+              <p>
+                I introduced a theme customization feature that allows users to change the
+                application's visual appearance. I also designed and implemented a special
+                Christmas theme, giving the application a festive holiday look while allowing
+                users to switch between different visual styles.
+              </p>
+            </div>
+          </article>
         </div>
       </div>
     </section>

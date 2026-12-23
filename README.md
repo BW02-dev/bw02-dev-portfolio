@@ -9,7 +9,7 @@ dependencies, ready for GitHub Pages.
 ├── index.html               ← portfolio home: hero, Projects, My journey, How I work
 ├── projects/
 │   ├── modcut.html          ← ModCut: versions, videos, milestones, process
-│   ├── make-plan.html       ← Make Plan v1.3 (video placeholder until the video is ready)
+│   ├── make-plan.html       ← Make Plan v1.6: demo video, features, themes, process
 │   ├── azezse.html          ← Azezse web platform (text cover until a screenshot is added)
 │   └── _template.html       ← starting point for a new project page
 ├── assets/
@@ -48,11 +48,10 @@ No JavaScript or CSS changes are needed.
 
 ## Make Plan video
 
-`projects/make-plan.html` shows a "Video presentation of Make Plan v1.3 — Coming soon"
-placeholder. When the YouTube video is ready, follow the boxed comment
-**YOUTUBE VIDEO FOR MAKE PLAN v1.3** in that file: delete the `PLACEHOLDER` block,
-un-comment the `PLAYER` block and put the video ID in both places. The rules in
-section 1 apply. The "Watch the demo" link in the hero points at the video section.
+`projects/make-plan.html` embeds the Make Plan v1.6 demo in the **Project demo**
+section, marked **`YOUTUBE VIDEO FOR MAKE PLAN v1.6`**. To use another video, replace
+the video ID (`o51RqDmwcI0`) in both the iframe `src` and the "Watch on YouTube" link.
+The rules in section 1 apply. The "Watch the demo" link in the hero points at this section.
 
 ---
 
